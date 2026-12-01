@@ -1,0 +1,117 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.bench.codmoverlay"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:5:5-77
+11-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:6:5-76
+12-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+13-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:7:5-93
+13-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:7:22-91
+14    <uses-permission android:name="android.permission.INJECT_EVENTS" />
+14-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:8:5-71
+14-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:8:22-69
+15
+16    <permission
+16-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+17        android:name="com.bench.codmoverlay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.bench.codmoverlay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:10:5-37:19
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.10.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/7e1a2fc594e7bfa544ec150457ded004/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:label="BenchTool"
+26-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:11:9-34
+27        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+27-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:12:9-65
+28        <activity
+28-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:14:9-19:20
+29            android:name="com.bench.codmoverlay.MainActivity"
+29-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:14:19-47
+30            android:exported="true" >
+30-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:14:48-71
+31            <intent-filter>
+31-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:15:13-18:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:16:17-68
+32-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:16:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:17:17-76
+34-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:17:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <service
+38-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:21:9-24:39
+39            android:name="com.bench.codmoverlay.OverlayService"
+39-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:22:13-43
+40            android:exported="false"
+40-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:24:13-37
+41            android:foregroundServiceType="mediaProjection" />
+41-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:23:13-60
+42        <service
+42-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:26:9-36:19
+43            android:name="com.bench.codmoverlay.AimAccessibilityService"
+43-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:27:13-52
+44            android:exported="true"
+44-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:28:13-36
+45            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+45-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:29:13-79
+46            <intent-filter>
+46-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:30:13-32:29
+47                <action android:name="android.accessibilityservice.AccessibilityService" />
+47-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:31:17-91
+47-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:31:25-89
+48            </intent-filter>
+49
+50            <meta-data
+50-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:33:13-35:71
+51                android:name="android.accessibilityservice"
+51-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:34:17-60
+52                android:resource="@xml/accessibility_service_config" />
+52-->/data/data/com.termux/files/home/codmoverlay/app/src/main/AndroidManifest.xml:35:17-69
+53        </service>
+54
+55        <provider
+55-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+56            android:name="androidx.startup.InitializationProvider"
+56-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+57            android:authorities="com.bench.codmoverlay.androidx-startup"
+57-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+58            android:exported="false" >
+58-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+59            <meta-data
+59-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+60-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+61                android:value="androidx.startup" />
+61-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/3d0440a49e3bef78165d0169cd74f825/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f3e41f3ea42d935c032864cd06993933/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+63-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f3e41f3ea42d935c032864cd06993933/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+64                android:value="androidx.startup" />
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/f3e41f3ea42d935c032864cd06993933/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+65        </provider>
+66    </application>
+67
+68</manifest>
